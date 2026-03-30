@@ -1,0 +1,23 @@
+# Build outputs
+*/Debug/
+*/Release/
+*/build/
+
+# Object files
+*.o
+*.elf
+*.hex
+*.bin
+
+# IDE files
+.settings/
+*.launch
+*.project
+*.cproject
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
